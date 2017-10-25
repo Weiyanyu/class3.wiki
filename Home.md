@@ -1,1 +1,1 @@
-Welcome to the class3 wiki!
+这是前后端交互的接口文档，记录下来方便前端。
